@@ -1,3 +1,2 @@
-Welcome to the Weather-App wiki!
+Welcome to the Weather-App!
 
-Link: https://kamilproszek.github.io/Weather-App/
